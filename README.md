@@ -14,7 +14,7 @@ $${\color{#B4B0B6}͜𓏼✚ㅤdazaiㅤorㅤosamuㅤ੭}$$
 
 $${\color{#646067}╋━ㅤI/ENTPㅤ﹑ㅤdazaiㅤintrojectㅤ﹐ㅤ16ㅤbodily}$$
 
-$${\color{#7D0F24}ㅤ♡⏝ㅤcheckㅤfluffle/linksㅤ𓈒ㅤsignㅤataㅤ౨ৎ}$$
+$${\color{#7D0F24}ㅤ♡⏝ㅤcheckㅤprns.cc/linksㅤ𓈒ㅤsignㅤtreeㅤ౨ৎ}$$
 
 ㅤ
 
